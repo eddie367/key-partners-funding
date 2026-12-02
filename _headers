@@ -16,3 +16,10 @@
   X-Robots-Tag: noindex, nofollow
 /what-is-transactional-funding*
   X-Robots-Tag: noindex, nofollow
+
+# Security headers on every page (12/1/26 security pass). No sitewide Referrer-Policy
+# here on purpose: the private term sheet and upload pages above set no-referrer, and
+# a second value would compete with it.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
