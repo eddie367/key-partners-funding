@@ -23,3 +23,8 @@
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
+
+# Self-hosted fonts (12/1/26). Long cache, and readable from DealHub, which shows the same term sheet.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
